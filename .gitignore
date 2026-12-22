@@ -481,7 +481,6 @@ $RECYCLE.BIN/
 # Vim temporary swap files
 *.swp
 
-tools/tree.txt
-tools/output.txt
-tools/files.txt
+tools
 docs/FleetPulse-spec.md
+docs/Status.md
