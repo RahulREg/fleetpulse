@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FleetPulse.Api/FleetPulse.Api.csproj" />
+    <Project Path="src/FleetPulse.Contracts/FleetPulse.Contracts.csproj" />
+    <Project Path="src/FleetPulse.Simulator/FleetPulse.Simulator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FleetPulse.Tests/FleetPulse.Tests.csproj" />
+  </Folder>
+</Solution>
